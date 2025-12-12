@@ -1,0 +1,51 @@
+# GitHub Hosts
+# 以下是一些常用的 GitHub IP 地址（请定期更新）
+
+# GitHub 主站
+140.82.112.3 github.com
+140.82.112.3 www.github.com
+140.82.112.3 api.github.com
+
+# GitHub 资源
+185.199.108.153 assets-cdn.github.com
+185.199.109.153 assets-cdn.github.com
+185.199.110.153 assets-cdn.github.com
+185.199.111.153 assets-cdn.github.com
+
+# GitHub 静态资源
+199.232.69.194 github.global.ssl.fastly.net
+151.101.1.194 github.global.ssl.fastly.net
+151.101.65.194 github.global.ssl.fastly.net
+
+# GitHub 用户内容
+185.199.108.133 raw.githubusercontent.com
+185.199.109.133 raw.githubusercontent.com
+185.199.110.133 raw.githubusercontent.com
+185.199.111.133 raw.githubusercontent.com
+
+# GitHub 头像
+185.199.108.133 avatars.githubusercontent.com
+185.199.109.133 avatars.githubusercontent.com
+185.199.110.133 avatars.githubusercontent.com
+185.199.111.133 avatars.githubusercontent.com
+
+# GitHub 上传
+185.199.108.133 uploads.github.com
+185.199.109.133 uploads.github.com
+185.199.110.133 uploads.github.com
+185.199.111.133 uploads.github.com
+
+# GitHub 发布
+185.199.108.133 releases.githubusercontent.com
+185.199.109.133 releases.githubusercontent.com
+185.199.110.133 releases.githubusercontent.com
+185.199.111.133 releases.githubusercontent.com
+
+# GitHub Pages
+185.199.108.153 pages.github.com
+185.199.109.153 pages.github.com
+185.199.110.153 pages.github.com
+185.199.111.153 pages.github.com
+
+
+
